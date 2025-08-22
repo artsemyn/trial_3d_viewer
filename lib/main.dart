@@ -16,7 +16,8 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(title: const Text('Flutter 3D Viewer')),
         body: const ModelViewer(
           // Ganti dengan nama file model 3D kamu
-          src: 'assets/boombox.glb',
+          src:
+              'https://raw.githubusercontent.com/artsemyn/trial_3d_viewer/refs/heads/master/assets/ball.glb',
 
           // Teks alternatif jika model gagal
           alt: 'A 3D model of an astronaut',
